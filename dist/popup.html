@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusRead</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="logo">FR</div>
+      <div>
+        <h1>FocusRead</h1>
+        <p class="tag">Private voice study companion</p>
+      </div>
+    </header>
+
+    <label class="field">
+      <span class="lbl">Mode</span>
+      <select id="mode" data-testid="popup-mode-select">
+        <option value="read_summary">Read aloud + summary</option>
+        <option value="read_only">Read aloud only</option>
+        <option value="summary_only">Summary only</option>
+      </select>
+    </label>
+
+    <label class="field">
+      <span class="lbl">Voice</span>
+      <select id="voice" data-testid="popup-voice-select" aria-describedby="voiceHint">
+        <option value="">System default</option>
+      </select>
+      <small id="voiceHint" class="hint-inline">Uses voices installed in your browser or operating system.</small>
+    </label>
+
+    <label class="field">
+      <span class="lbl">Speed</span>
+      <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1" data-testid="popup-speed-range" />
+      <span id="speedVal" class="val">1.0×</span>
+    </label>
+
+    <button id="activate" class="cta" data-testid="popup-activate-btn">
+      Activate on this page
+    </button>
+
+    <p class="hint">
+      After activating, <b>click any highlighted paragraph</b> on the page to start. Your page text stays in your browser.
+    </p>
+
+    <button id="stop" class="secondary" data-testid="popup-stop-btn">
+      Stop reading
+    </button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

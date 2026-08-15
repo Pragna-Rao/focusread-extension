@@ -1,0 +1,84 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Outfit', 'DM Sans', -apple-system, sans-serif;
+  width: 340px;
+  background: #FDFCF8;
+  color: #0A0A0A;
+}
+.wrap { padding: 18px 18px 20px; }
+.hdr {
+  display: flex; align-items: center; gap: 12px;
+  padding-bottom: 14px; margin-bottom: 14px;
+  border-bottom: 2px solid #0A0A0A;
+}
+.logo {
+  width: 40px; height: 40px;
+  background: #CCFF00;
+  border: 2px solid #0A0A0A;
+  display: grid; place-items: center;
+  font-weight: 900; font-size: 15px;
+  box-shadow: 3px 3px 0 #0A0A0A;
+}
+h1 { font-size: 18px; font-weight: 900; letter-spacing: -0.02em; }
+.tag { font-size: 11px; color: #666; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; }
+.field { display: block; margin-bottom: 12px; }
+.lbl {
+  display: block;
+  font-size: 10px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.15em; color: #0A0A0A; margin-bottom: 6px;
+}
+.val { font-size: 12px; font-weight: 700; color: #666; margin-left: 6px; }
+select, input[type="text"] {
+  width: 100%; padding: 9px 10px;
+  background: #fff; color: #0A0A0A;
+  border: 2px solid #0A0A0A;
+  font-family: inherit; font-size: 13px; font-weight: 600;
+  border-radius: 0;
+  cursor: pointer;
+}
+select:focus, input:focus { outline: none; box-shadow: 3px 3px 0 #CCFF00; }
+input[type="range"] {
+  width: calc(100% - 44px);
+  vertical-align: middle;
+  accent-color: #0A0A0A;
+}
+.cta {
+  width: 100%; padding: 12px;
+  background: #CCFF00; color: #0A0A0A;
+  border: 2px solid #0A0A0A;
+  box-shadow: 4px 4px 0 #0A0A0A;
+  font-family: inherit; font-weight: 900; font-size: 14px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 0;
+  margin-top: 4px;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.cta:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #0A0A0A; }
+.cta:active { transform: translate(0, 0); box-shadow: 2px 2px 0 #0A0A0A; }
+.secondary {
+  width: 100%; padding: 10px;
+  background: #fff; color: #0A0A0A;
+  border: 2px solid #0A0A0A;
+  font-family: inherit; font-weight: 700; font-size: 12px;
+  cursor: pointer;
+  border-radius: 0;
+  margin-top: 10px;
+}
+.secondary:hover { background: #F0EFEA; }
+.hint {
+  font-size: 12px; color: #444; margin: 12px 0 4px;
+  line-height: 1.4;
+  padding: 8px 10px;
+  background: #F3F2EE;
+  border-left: 3px solid #CCFF00;
+}
+.hint-inline {
+  display: block;
+  margin-top: 5px;
+  color: #666;
+  font-size: 11px;
+  line-height: 1.35;
+}
+.hint b { color: #0A0A0A; }

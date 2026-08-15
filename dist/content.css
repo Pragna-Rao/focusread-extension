@@ -1,0 +1,118 @@
+.fr-clickable {
+  cursor: pointer !important;
+  transition: background-color 150ms ease, box-shadow 150ms ease !important;
+  position: relative;
+}
+.fr-clickable:hover {
+  background: rgba(204, 255, 0, 0.35) !important;
+  box-shadow: 0 0 0 2px #0A0A0A inset !important;
+}
+.fr-active {
+  background: rgba(204, 255, 0, 0.55) !important;
+  box-shadow: 0 0 0 2px #0A0A0A inset !important;
+}
+
+#fr-panel {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  width: 360px !important;
+  max-height: calc(100vh - 40px) !important;
+  background: #FDFCF8 !important;
+  color: #0A0A0A !important;
+  border: 2px solid #0A0A0A !important;
+  box-shadow: 6px 6px 0 #0A0A0A !important;
+  font-family: 'Outfit', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 14px !important;
+  z-index: 2147483647 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+#fr-panel * { box-sizing: border-box !important; }
+.fr-panel-hdr {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 12px 14px !important;
+  border-bottom: 2px solid #0A0A0A !important;
+  background: #fff !important;
+}
+.fr-logo {
+  width: 32px !important; height: 32px !important;
+  background: #CCFF00 !important;
+  border: 2px solid #0A0A0A !important;
+  display: grid !important; place-items: center !important;
+  font-weight: 900 !important; font-size: 12px !important;
+  color: #0A0A0A !important;
+}
+.fr-title-wrap { flex: 1 !important; min-width: 0 !important; }
+.fr-title { font-weight: 900 !important; font-size: 15px !important; letter-spacing: -0.01em !important; color: #0A0A0A !important; }
+.fr-sub { font-size: 11px !important; color: #666 !important; text-transform: uppercase !important; letter-spacing: 0.12em !important; font-weight: 700 !important; margin-top: 2px !important; overflow: hidden !important; text-overflow: ellipsis !important; white-space: nowrap !important; }
+.fr-close {
+  background: transparent !important;
+  border: 2px solid #0A0A0A !important;
+  width: 28px !important; height: 28px !important;
+  cursor: pointer !important;
+  font-size: 18px !important; line-height: 1 !important;
+  font-weight: 900 !important;
+  color: #0A0A0A !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+.fr-close:hover { background: #CCFF00 !important; }
+
+.fr-body { padding: 14px !important; overflow-y: auto !important; }
+.fr-section { margin-bottom: 14px !important; }
+.fr-section-lbl {
+  font-size: 10px !important; font-weight: 800 !important;
+  text-transform: uppercase !important; letter-spacing: 0.18em !important;
+  color: #0A0A0A !important; margin-bottom: 6px !important;
+}
+.fr-now {
+  font-size: 13px !important; line-height: 1.45 !important;
+  color: #333 !important;
+  background: #F3F2EE !important;
+  padding: 10px !important;
+  border-left: 3px solid #CCFF00 !important;
+  max-height: 100px !important;
+  overflow-y: auto !important;
+}
+.fr-summary {
+  font-size: 13.5px !important; line-height: 1.55 !important;
+  color: #0A0A0A !important;
+  background: #fff !important;
+  padding: 12px !important;
+  border: 2px solid #0A0A0A !important;
+  white-space: pre-wrap !important;
+  max-height: 300px !important;
+  overflow-y: auto !important;
+}
+.fr-loading {
+  color: #666 !important; font-style: italic !important;
+}
+.fr-err { color: #B00020 !important; }
+.fr-controls {
+  display: grid !important;
+  grid-template-columns: 1fr 1.4fr 1fr !important;
+  gap: 8px !important;
+  margin-top: 4px !important;
+}
+.fr-btn {
+  padding: 9px 8px !important;
+  background: #fff !important;
+  color: #0A0A0A !important;
+  border: 2px solid #0A0A0A !important;
+  font-family: inherit !important;
+  font-weight: 800 !important;
+  font-size: 12px !important;
+  cursor: pointer !important;
+  border-radius: 0 !important;
+  transition: transform 120ms ease, background 120ms ease !important;
+}
+.fr-btn:hover { background: #F0EFEA !important; }
+.fr-btn-primary {
+  background: #CCFF00 !important;
+  box-shadow: 3px 3px 0 #0A0A0A !important;
+}
+.fr-btn-primary:hover { transform: translate(-1px, -1px) !important; box-shadow: 4px 4px 0 #0A0A0A !important; }
